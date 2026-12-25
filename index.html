@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blair Page | Full Stack AWS OpenStack Data Ops</title>
+  <meta name="description" content="AWS Certified | MBA in AI Product Management (in progress) | 20+ years of server experience and 13+ years in cloud infrastructure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Blair Page" />
+  <meta property="og:title" content="Blair Page | Cloud, AI &amp; Product Management" />
+  <meta property="og:description" content="AWS Certified | MBA in AI Product Management (in progress) | 20+ years of server experience and 13+ years in cloud infrastructure." />
+  <meta property="og:url" content="https://blairyfairy.github.io/portfolio-card/" />
+  <meta property="og:image" content="https://blairyfairy.github.io/portfolio-card/01Banner.png" />
+  <meta property="og:image:secure_url" content="https://blairyfairy.github.io/portfolio-card/01Banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="2048" />
+  <meta property="og:image:height" content="682" />
+  <meta property="og:image:alt" content="Blair Page purple planetary banner with INSIDE LVMH and AWS Certified branding." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Blair Page | Cloud, AI &amp; Product Management" />
+  <meta name="twitter:description" content="AWS Certified | MBA in AI Product Management (in progress) | 20+ years of server experience and 13+ years in cloud infrastructure." />
+  <meta name="twitter:image" content="https://blairyfairy.github.io/portfolio-card/01Banner.png" />
+  <meta name="twitter:image:alt" content="Blair Page purple planetary banner with INSIDE LVMH and AWS Certified branding." />
+  <link rel="icon" type="image/png" href="Favicon.png?v=20261205">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261205">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+
+  <style id="blair-page-card-branding-only-fix">
+    /* Branding-only override copied from index.html's brand lockup styling. */
+    .profile-card .card-brand-lockup {
+      display: grid !important;
+      grid-template-columns: auto auto !important;
+      grid-template-rows: auto auto !important;
+      column-gap: 0.38em !important;
+      row-gap: 0.28em !important;
+      align-items: center !important;
+      justify-content: center !important;
+      width: fit-content !important;
+      max-width: 100% !important;
+      margin: 0 auto 0.5rem !important;
+      font-size: 1rem !important;
+    }
+    .profile-card .card-brand-heading { display: contents !important; }
+    .profile-card .card-brand-mark {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      height: clamp(2rem, 4.6vw, 2.6rem) !important;
+      width: clamp(2rem, 4.6vw, 2.6rem) !important;
+      max-width: none !important;
+      object-fit: contain !important;
+      display: block !important;
+      align-self: center !important;
+      margin: 0 !important;
+      filter: none !important;
+    }
+    .profile-card .card-brand-text {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      justify-self: center !important;
+      display: block !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      line-height: 1.1 !important;
+      text-align: center !important;
+      white-space: nowrap !important;
+      font-weight: 800 !important;
+      font-size: 1.15em !important;
+      letter-spacing: -0.015em !important;
+      background: linear-gradient(180deg, #ffffff 0%, #f0eff4 45%, #c9b3c7 100%) !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+      color: transparent !important;
+      filter: drop-shadow(0 2px 10px rgba(0,0,0,0.35)) !important;
+    }
+    .profile-card .card-brand-lockup .sub-name {
+      grid-column: 2 !important;
+      grid-row: 2 !important;
+      justify-self: center !important;
+      position: relative !important;
+      margin: 0 !important;
+      padding: 0.55em 0 0 !important;
+      text-align: center !important;
+      white-space: nowrap !important;
+      font-size: 0.6rem !important;
+      font-weight: 500 !important;
+      letter-spacing: 0.1em !important;
+      text-transform: uppercase !important;
+      color: var(--dusty-mauve, #9e829c) !important;
+      opacity: 0.95 !important;
+    }
+    .profile-card .card-brand-lockup .sub-name::before {
+      content: "" !important;
+      position: absolute !important;
+      top: 0 !important;
+      left: 12% !important;
+      right: 12% !important;
+      height: 1px !important;
+      background: linear-gradient(90deg, transparent, rgba(158,130,156,0.85), transparent) !important;
+    }
+    /* Logo-only gemstone hover: a gentle 3D facet tilt, glinting lavender highlights, and a small lift. */
+    .profile-card .card-brand-mark {
+      transform: perspective(520px) translateZ(0) rotateX(0deg) rotateY(0deg) scale(1);
+      transform-origin: 50% 50%;
+      transition: transform 260ms cubic-bezier(.2,.75,.25,1), filter 260ms ease;
+      will-change: transform, filter;
+      backface-visibility: hidden;
+    }
+    .profile-card .card-brand-mark:hover,
+    .profile-card .card-brand-mark-link:hover .card-brand-mark,
+    .profile-card .card-brand-mark-link:focus-visible .card-brand-mark {
+      filter:
+        brightness(1.08)
+        saturate(1.12)
+        drop-shadow(0 0 2px rgba(255,255,255,0.98))
+        drop-shadow(0 0 5px rgba(247,225,255,0.95))
+        drop-shadow(0 0 10px rgba(205,160,218,0.9))
+        drop-shadow(0 0 16px rgba(155,113,190,0.62)) !important;
+      animation: cardBrandLogoGemTilt 920ms cubic-bezier(.22,.7,.25,1) both;
+    }
+    @keyframes cardBrandLogoGemTilt {
+      0%   { transform: perspective(520px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) translateY(0) scale(1); }
+      18%  { transform: perspective(520px) rotateX(5deg) rotateY(-8deg) rotateZ(-1.1deg) translateY(-1px) scale(1.035); }
+      36%  { transform: perspective(520px) rotateX(-3deg) rotateY(6deg) rotateZ(1deg) translateY(0) scale(1.04); }
+      53%  { transform: perspective(520px) rotateX(2deg) rotateY(-4deg) rotateZ(-0.65deg) translateY(-0.5px) scale(1.04); }
+      70%  { transform: perspective(520px) rotateX(-1deg) rotateY(2.5deg) rotateZ(0.35deg) translateY(0) scale(1.035); }
+      86%  { transform: perspective(520px) rotateX(0.5deg) rotateY(-1deg) rotateZ(-0.15deg) translateY(0) scale(1.03); }
+      100% { transform: perspective(520px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) translateY(0) scale(1.03); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .profile-card .card-brand-mark,
+      .profile-card .card-brand-mark:hover {
+        animation: none !important;
+        transition: none !important;
+        transform: none !important;
+      }
+    }
+    @media (max-width: 480px) {
+      .profile-card .card-brand-lockup .sub-name {
+        font-size: 0.54rem !important;
+        letter-spacing: 0.08em !important;
+      }
+    }
+  </style>
+
+  <style id="card-gem-link-main-website-fix">
+    /* Make only the gemstone clickable while preserving its grid position and hover effect. */
+    .profile-card .card-brand-mark-link {
+      display: contents !important;
+      text-decoration: none !important;
+      outline-offset: 3px;
+    }
+    .profile-card .card-brand-mark-link:focus-visible .card-brand-mark {
+      filter: brightness(1.08) drop-shadow(0 0 5px rgba(247,225,255,0.95)) !important;
+    }
+  </style>
+
+  <style id="card-brand-text-centered-logo-left-fix">
+    /* Center the Blair Page text on the card axis; place the logo immediately to its left. */
+    .profile-card .card-brand-lockup {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important;
+      grid-template-rows: auto auto !important;
+      column-gap: 0 !important;
+      row-gap: 0.28em !important;
+      align-items: center !important;
+      justify-content: stretch !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 auto 0.5rem !important;
+      box-sizing: border-box !important;
+    }
+    .profile-card .card-brand-heading { display: contents !important; }
+    .profile-card .card-brand-mark {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      justify-self: end !important;
+      margin: 0 0.38em 0 0 !important;
+    }
+    .profile-card .card-brand-text {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      justify-self: center !important;
+      text-align: center !important;
+    }
+    .profile-card .card-brand-lockup .sub-name {
+      grid-column: 2 !important;
+      grid-row: 2 !important;
+      justify-self: center !important;
+      text-align: center !important;
+    }
+    @media (max-width: 480px) {
+      .profile-card .card-brand-mark { margin-right: 0.3em !important; }
+    }
+  </style>
+
+<!-- Append-only: equal icon-to-text spacing for every link badge. Each SVG has different built-in padding inside its viewBox, and the icon box was a fixed 26px,
+     so gaps looked uneven. The box now hugs the icon and each icon's empty side padding is cancelled with a negative margin. No existing rule or markup changed. -->
+<style id="badge-icon-equal-gap-fix">
+  html body .profile-info .brand-badge-row > a.badge-item .icon-wrap{
+    flex:0 0 auto !important;
+    width:auto !important;
+    height:20px !important;
+  }
+  html body .profile-info .brand-badge-row > a.badge-item .icon-wrap svg{
+    flex:0 0 20px !important;
+  }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://linktr.ee/blairpage"] .icon-wrap svg{ margin:0 -3.75px 0 -3.75px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://discord.com/users/BlairPage"] .icon-wrap svg{ margin:0 -1.51px 0 -0.62px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://wa.me/16502489346"] .icon-wrap svg{ margin:0 -1.72px 0 -1.67px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://www.deviantart.com/blarghtrill"] .icon-wrap svg{ margin:0 -6.33px 0 -4.25px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/aws_exam_results_pdf_viewer.html"] .icon-wrap svg{ margin:0 -1.84px 0 -1.84px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/linux_lordi_github_page.html"] .icon-wrap svg{ margin:0 -5.00px 0 -5.00px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/jag_report_page.html"] .icon-wrap svg{ margin:0 -1.88px 0 -1.88px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/assessment_page.html"] .icon-wrap svg{ margin:0 -2.50px 0 -2.50px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/95-100_ATS_Gap_Differential.html"] .icon-wrap svg{ margin:0 -2.62px 0 -2.62px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/Blairs_Job_Titles_ATS.html"] .icon-wrap svg{ margin:0 -3.25px 0 -3.25px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://hub.docker.com/repositories/blairyfairy"] .icon-wrap svg{ margin:0 -1.28px 0 -1.48px !important; }
+  html body .profile-info .brand-badge-row > a.badge-item[href="https://blairyfairy.github.io/BlairPage/blairs_gardening_gallery.html"] .icon-wrap svg{ margin:0 -2.19px 0 -2.19px !important; }
+</style>
+
+<!-- Credential-brand-only merge: same artwork and proportions as main profile; all other card styles preserved. -->
+<style id="bp-card-main-profile-credential-branding">
+.top-bar .bp-credential-brand-links.bp-brand-links{
+  display:flex !important; align-items:flex-start !important; justify-content:flex-start !important;
+  flex-direction:row !important; gap:10px !important; min-width:0 !important;
+  width:auto !important; max-width:calc(100% - 76px) !important;
+  margin:0 !important; padding:0 !important; background:transparent !important;
+  border:0 !important; box-shadow:none !important; line-height:normal !important;
+}
+.top-bar .bp-brand-links .bp-brand-link{
+  display:flex !important; flex-direction:column !important; align-items:flex-start !important;
+  justify-content:flex-start !important; flex:0 0 auto !important;
+  width:auto !important; min-width:0 !important; padding:0 !important; margin:0 !important;
+  background:none !important; border:0 !important; border-radius:0 !important;
+  text-decoration:none !important; box-shadow:none !important; transform:none !important;
+  transition:none !important; line-height:1 !important;
+}
+.top-bar .bp-brand-links .bp-exact-lvmh{
+  display:block !important; width:94px !important; height:auto !important; aspect-ratio:174/95 !important;
+  object-fit:contain !important; margin:0 !important; padding:0 !important;
+  transform:none !important; transition:filter .22s ease !important;
+}
+.top-bar .bp-brand-links .bp-exact-aws{
+  display:block !important; width:154px !important; height:auto !important; aspect-ratio:398/90 !important;
+  object-fit:contain !important; margin:0 !important; padding:0 !important;
+  transform:none !important; transition:filter .22s ease !important;
+}
+.top-bar .bp-brand-links .bp-training-status{
+  display:block !important; position:static !important; align-self:flex-start !important;
+  margin:-3px 0 0 0 !important; padding:0 !important;
+  font:400 12px/1.1 Arial,Helvetica,sans-serif !important;
+  letter-spacing:0 !important; white-space:nowrap !important; color:#9e829c !important;
+  text-align:left !important; transform:none !important; transition:none !important;
+  text-shadow:none !important; filter:none !important;
+}
+.top-bar .bp-brand-links .bp-brand-link:hover .bp-exact-lvmh,
+.top-bar .bp-brand-links .bp-brand-link:hover .bp-exact-aws,
+.top-bar .bp-brand-links .bp-brand-link:focus-visible .bp-exact-lvmh,
+.top-bar .bp-brand-links .bp-brand-link:focus-visible .bp-exact-aws{
+  filter:drop-shadow(0 0 3px rgba(255,255,255,.9)) drop-shadow(0 0 8px rgba(255,255,255,.5)) !important;
+  transform:none !important;
+}
+.top-bar .bp-brand-links .bp-brand-link:hover .bp-training-status,
+.top-bar .bp-brand-links .bp-brand-link:focus-visible .bp-training-status{
+  transform:none !important; filter:none !important; text-shadow:none !important;
+}
+@media(max-width:480px){
+  .top-bar .bp-credential-brand-links.bp-brand-links{gap:7px !important; max-width:calc(100% - 62px) !important;}
+  .top-bar .bp-brand-links .bp-exact-lvmh{width:72px !important;}
+  .top-bar .bp-brand-links .bp-exact-aws{width:115px !important;}
+  .top-bar .bp-brand-links .bp-training-status{font-size:10px !important; margin-top:-2px !important;}
+}
+@media(max-width:340px){
+  .top-bar .bp-brand-links .bp-exact-lvmh{width:62px !important;}
+  .top-bar .bp-brand-links .bp-exact-aws{width:99px !important;}
+}
+</style>
+
+<!-- Main-profile exact credential dimensions only; preserve all links, artwork and other styling. -->
+<style id="bp-card-exact-main-profile-credential-dimensions-20261104">
+.top-bar .bp-brand-links .bp-exact-lvmh { width:64px !important; height:35px !important; aspect-ratio:174/95 !important; }
+.top-bar .bp-brand-links .bp-exact-aws { width:106px !important; height:28px !important; aspect-ratio:398/90 !important; }
+.top-bar .bp-brand-links .bp-training-status { font-size:9px !important; line-height:1.1 !important; }
+@media(max-width:640px) {
+  .top-bar .bp-brand-links .bp-exact-lvmh { width:52px !important; height:28.4px !important; }
+  .top-bar .bp-brand-links .bp-exact-aws { width:89px !important; height:25px !important; }
+  .top-bar .bp-brand-links .bp-training-status { font-size:8px !important; }
+}
+@media(max-width:390px) {
+  .top-bar .bp-brand-links .bp-exact-lvmh { width:46px !important; height:25.1px !important; }
+  .top-bar .bp-brand-links .bp-exact-aws { width:80px !important; height:23px !important; }
+  .top-bar .bp-brand-links .bp-training-status { font-size:7.5px !important; }
+}
+</style>
+
+<!-- Match the main index.html credential pair: identical artwork dimensions, link-to-link spacing and label placement. -->
+<style id="bp-card-main-index-credential-pair-exact-spacing-20261104">
+html body .top-bar .bp-credential-brand-links.bp-brand-links {
+  display:flex !important;
+  flex-direction:row !important;
+  flex-wrap:nowrap !important;
+  align-items:flex-start !important;
+  justify-content:flex-start !important;
+  gap:clamp(8px,1.1vw,15px) !important;
+  column-gap:clamp(8px,1.1vw,15px) !important;
+  row-gap:0 !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links > .bp-brand-link {
+  flex:0 0 auto !important;
+  margin:0 !important;
+  padding:0 !important;
+  min-height:0 !important;
+  align-self:flex-start !important;
+  transform:none !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links > .bp-lvmh-link {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  justify-content:flex-start !important;
+  gap:0 !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links > .bp-aws-link {
+  display:flex !important;
+  flex-direction:row !important;
+  align-items:center !important;
+  justify-content:flex-start !important;
+  gap:0 !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-lvmh {
+  width:64px !important; height:35px !important; object-fit:contain !important; margin:0 !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-aws {
+  width:106px !important; height:28px !important; object-fit:contain !important; margin:0 !important;
+}
+html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-training-status {
+  margin:0 !important; padding:0 !important; font:400 9px/1.1 Arial,Helvetica,sans-serif !important;
+  align-self:flex-start !important; text-align:left !important; letter-spacing:0 !important;
+}
+@media (max-width:640px) {
+  html body .top-bar .bp-credential-brand-links.bp-brand-links {gap:8px !important; column-gap:8px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-lvmh {width:52px !important; height:28.4px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-aws {width:86px !important; height:19.45px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-training-status {font-size:8px !important;line-height:1.05 !important;}
+}
+@media (max-width:390px) {
+  html body .top-bar .bp-credential-brand-links.bp-brand-links {gap:6px !important; column-gap:6px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-lvmh {width:46px !important; height:25.1px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-exact-aws {width:76px !important; height:17.2px !important;}
+  html body .top-bar .bp-credential-brand-links.bp-brand-links .bp-training-status {font-size:7.5px !important;}
+}
+</style>
+<style id="bp-profile-card-dark-background-only-20261105">
+/* Only the card surface changes in dark mode; the existing toggle, page background, and light theme remain untouched. */
+body.dark .profile-card {
+  background: #332634 !important;
+  background-color: #332634 !important;
+  background-image: none !important;
+}
+</style>
+<style id="bp-theme-toggle-match-bak1-20261110">
+/* Match bak1 main-profile toggle dimensions, border and top-right header anchor.
+   Scoped to the toggle so the remaining header and portfolio are unchanged. */
+.top-bar { position:relative !important; }
+.top-bar > button#themeToggle.theme-btn {
+  position:absolute !important;
+  top:1rem !important;
+  right:2rem !important;
+  left:auto !important;
+  bottom:auto !important;
+  margin:0 !important;
+  width:auto !important;
+  min-width:44px !important;
+  max-width:none !important;
+  height:auto !important;
+  min-height:34px !important;
+  padding:.4rem 1rem !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  box-sizing:border-box !important;
+  font-size:.85rem !important;
+  line-height:1 !important;
+  letter-spacing:0 !important;
+  color:var(--text-light,#f0eff4) !important;
+  background:var(--glass-bg,rgba(240,239,244,.08)) !important;
+  background-image:none !important;
+  border:1px solid var(--glass-border,rgba(240,239,244,.22)) !important;
+  border-radius:20px !important;
+  box-shadow:none !important;
+  backdrop-filter:none !important;
+  -webkit-backdrop-filter:none !important;
+  appearance:none !important;
+  -webkit-appearance:none !important;
+  cursor:pointer !important;
+  transition:background .35s ease,border-color .35s ease,color .35s ease,box-shadow .25s ease,transform .2s ease !important;
+}
+.top-bar > button#themeToggle.theme-btn:hover {
+  transform:translateY(-1px) !important;
+  box-shadow:0 4px 14px rgba(0,0,0,.28) !important;
+}
+@media(max-width:900px){.top-bar > button#themeToggle.theme-btn{top:.82rem !important;right:1rem !important;}}
+@media(max-width:640px){.top-bar > button#themeToggle.theme-btn{top:.74rem !important;right:.72rem !important;}}
+@media(max-width:420px){.top-bar > button#themeToggle.theme-btn{top:.68rem !important;right:.58rem !important;min-width:42px !important;min-height:32px !important;padding:.36rem .82rem !important;font-size:.8rem !important;}}
+
+/* Preserve the original card's vertical position: no extra pseudo-element
+   or additional header row. The credential lockup retains its native height. */
+.top-bar::after { content:none !important; display:none !important; }
+</style>
+<style id="bp-profile-card-balanced-top-gap-20261110">
+/* Move the card itself upward without moving or resizing the approved header/toggle.
+   A positional offset works even when other styles override margins. */
+html body main.container > article.profile-card {
+  position: relative !important;
+  top: -18px !important;
+  margin-top: 0 !important;
+}
+@media (max-width: 640px) {
+  html body main.container > article.profile-card {
+    top: -15px !important;
+  }
+}
+</style>
+</head>
+<body>
+
+  <!-- 🌟 Executive Header: Credentials and credibility -->
+  <header class="top-bar">
+    <div class="bp-credential-brand-links bp-brand-links" aria-label="Credential shortcuts">
+    <a class="bp-brand-link bp-lvmh-link" href="https://blairyfairy.github.io/BlairPage/#certifications" target="_blank" rel="noopener noreferrer" aria-label="INSIDE LVMH — jump to Certifications">
+      <img class="bp-exact-lvmh" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAK4AAABfCAYAAABxwvxSAAAIK0lEQVR42u2df4gWRRzGn+3C48RQlJNEUQzFOFGEk8C4MBTCMBLFUDyUDqUwBEUhEkU5MRKiSISTQlFOlBNFKRQlKTwURUgSD0VRlI6E8ECMRLmDl7c/3n1xnZvdnZmd/f184OV9d3Zn57uzzzvzndnZGadarYKQvPEas4BQuIRQuIRQuITCJYTCJYTCJeXhdcN4SwGs8GyvVIhTBeDEdB3TAOz2bO8EcNfgPCMA3AMwOeCYAQALAfQpnnMBgM882x0AXoTE6QIwVsPuCoD7rk19hteugq5dKmx3bdfCMXwAIUaaCeC2QpzLAN6LIUP/ANDq2b4PYLpG/CYAzw3SfQRgkmZerQNwUDNOFGZr/MmQoF11rgOYm3VXoU0ofbLAakPRAsDEmG6mTW66Nl6kjyuvqlT5EcDUmK9L1Z4WAN0B+48D+KUg93q+K+A/y+zjijRoHv8gRn9Xx55bhlVr0qWsSl41uzVaG4DNAcfNsdjeOG7Jx01NuKb+kpNi+m2SsJEKDae6kEYAGMxQITQA4LT72aLwJ6sCaAQwFCHNlWldbNrdYWn6h5eE7Z2Koq0z5Aq4PeO1qhNQQAwip2ShH/dcRvJil2G8Yzm51w6AwxkrPHIt3EUAVoEkQQeAI5LwzrIKtyFi/KNu4wIZsafIrJGE7SircCsWzvHY4nWZ2NNVIvHKfN4TFK555lUTtEf0TdeXvCReTldBncaYxKtiT3tRGioWS90ZZRNuk2G8IQDvW6i2Gwz/SH6t7BElLXUvsVdBnV4AX0uq7cUJtbJlDObN57NEc9mE+yJi/O0AnglhZzQyshLB53YCfL4qas/4i8qWvBqepYHkb8Tc0xAm3q0++y66Au4soHBPRoxfNfxsLJJw4+5pCGOPT2Oxzo4CNt76U0p3VtGE61fyJiWY+viDNSGlzFQUlwVlchVsPql6BuAjSfihBO054grY762OBwDWFlS4oxNI43hWhGu7++gsgP1C2KcBDaW4HvHORG2oo4wDNqq8DNKr6dqZfC4UpVdBxhc+DaXRlnsVVK7Nr+fhZgGF+6RMrkIlJvtkgnmakj0O5COr8txg+zivhmfVVYja0xCXPWsKVrr+XHbhVmK2c7ymeCsJ/5EOgJS+V0HGAIBlkvB9KdkjTmBRlB6GmSxx7XMaw4cibvDpaYjbnpUFEKmsxrpdNuEmRbtPT0PSDwSuF7D2PUxXIV5kPubYFO0pSmnbUUbhDiVst5OyPe8UTLT72ThLjvEG9th6PeeasP19jkULyB/20MeNsadBdzKOLkR/w6FVEpb1ca2jA0Tr5PHm531i52Mwm5RuEMApg3gtqE1p6qWSA8E+LZJogXTnDrPFEpg9dl3qxhsAMAXh4y2qGc/Daah1DbahNiApiD7UJveLSo8l2/cCuJqGcNMudRxBWDr2NGP4/Li9qI38Cpt9e0zKvqkJHwI4b+lcKyyd56BuhDw3zoKqvYaIVeN8BdGOA/Bvjmqm7e71n8+gbRfSEm5WmKIo8HER0uh3z5GH4X+XUXsdycHwN6mzwgdJ+rhOQnFMRLUO4cP1nnjsaUXtRciw1+F7IZ8DIq95hTzb5XD1dJJHuM4ZoXAJoXAJoXAJhUsIhUsIhUsoXEIoXEIoXEIoXELhEkLhEkLhEgqXEAqXkPiFq7MUkI3zhLEoIK53lvCbEdJQoVvx/KrXPStivh2icF9lEobPlOhlP17O7x9EI4LnQXgC4C0Fe84D2CkJ78err13Phv+kIf9ZyL/VPnkxRggLy5v6e2F9Pvvr8ff67J/t7u8oi3BNXt2pSjJVlxkA7vjcIB1GeQS4BcFTIVUtpOflKwDfGJxPtGM6hs+3qxP/JIBPyuYqpCVcm0KqKsa9iOFz6UaZGMPU/qj5J8Z/G8Bd+rgJ/mksnGOD+63iXtyQhJku97Q4xXwbCNmmcFNAd/ml+lT6DyOkabKAx5kU80ichKSJwk2eMRZKQN0pMsWSXnfJpMmeBlEaNIRsU7gplB4AsFkx7hVPKz4q2zSO/cvjH5MSuwpLhO3vFOPNi1BSTRL27VY8R31e3Q5Kh8KV9eu2hMSpr/BtOoXUI0mYymzlg+73YUqHwpWJ91bI8b+53zrTiYrHiiu0dyme52DKedUUcl0UborugkpreVnENM9KwlYHHP/Y/V5n+dqrmp83Wd5me5DN84AbDdQW7IuK+Ni4O+DYZh8Xg5RcuI0ax9pq0e8K8J+9nPJp1NnA0fyQjAlXtjaZuCzTDvfbpA/Vr7/zqo//7GVphvLpoeJ1UbgJIgpSXAivM4Y035WETfP83mhQI5CSCVfmAnzq8TEBYG4Cdtzz/P4hoEYgJRNu0KLRe4TtQ0Kr3nQB6EqInykyEbUB60BtBFZWqGhcF4VrkeUAHgTs3yoJq6/meCxCurq+4N8Azrm/szRskGMVUhLuCYQvZSoO1auv5tgeId2wkmmCT3jWBmkPscRNXrjrFUvO8TGkPSpk/z8+4Sczds9KOYwxTeE2Qf2xahxiblU4ZqGw/W0G79lkjfYChesiW3W8RSHeKrx8ErZJMa0pIe6DLnPc76DHur8L219qCMiUGRHjd1K4/vQA+BUvR0d5uYXw5+tHPcfvVUyz3/N7k+H1zXNt976n1Q3gEvwXUK6L9YZk31g33jW8HJfrperu3yeEb5PYUecOag89ekL++H7xF7i29Fj4E+QG1Zclbc1DoPty4loAB2D+qHM3ggeJj4R81fSqT5ptruiV8tYg/yb4+NpXoDb++HMAP1G4hLBxRgiFSyhcQihcQihcQihcUij+B0KGydL7pg9IAAAAAElFTkSuQmCC" alt="INSIDE LVMH" />
+      <span class="bp-training-status" aria-hidden="true" style="min-width:58px;">&#160;</span>
+    </a>
+    <a class="bp-brand-link bp-aws-link" href="https://blairyfairy.github.io/BlairPage/#credly-badges" target="_blank" rel="noopener noreferrer" aria-label="AWS Certified — jump to Credly badges">
+      <img class="bp-exact-aws" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzOTggOTAiIHJvbGU9ImltZyIgYXJpYS1sYWJlbD0iYXdzIGNlcnRpZmllZCI+PHRleHQgeD0iMiIgeT0iNjYiIGZpbGw9IiNmZmYiIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2EgTmV1ZSxIZWx2ZXRpY2EsQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI3NSIgZm9udC13ZWlnaHQ9IjIwMCIgbGV0dGVyLXNwYWNpbmc9Ii00Ij5hd3M8L3RleHQ+PHBhdGggZD0iTTE0NSAyNCBMMTY0LjA1IDM1IEwxNjQuMDUgNTcgTDE0NSA2OCBMMTI1Ljk1IDU3IEwxMjUuOTUgMzUgWiIgZmlsbD0iI2ZmOTkwMCIvPjxwYXRoIGQ9Ik0xMzYgNDYgTDE0MyA1MyBMMTU1IDM5IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIxNzAiIHk9IjY2IiBmaWxsPSIjZmZmIiBmb250LWZhbWlseT0iSGVsdmV0aWNhIE5ldWUsSGVsdmV0aWNhLEFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjkiIGZvbnQtd2VpZ2h0PSIxMDAiIGxldHRlci1zcGFjaW5nPSItMiI+Y2VydGlmaWVkPC90ZXh0Pjwvc3ZnPg==" alt="aws certified" />
+    </a>
+  </div>
+    <button id="themeToggle" class="theme-btn">🌙</button>
+  </header>
+
+  <main class="container">
+    <article class="profile-card">
+
+      <!-- 📸 Profile Image -->
+      <img src="profile-card.jpg"
+           alt="Blair Page"
+           class="profile-img"
+           onerror="this.onerror=null; this.src='https://via.placeholder.com/180';">
+
+      <section class="profile-info">
+        <div class="card-brand-lockup">
+          <h2 class="card-brand-heading"><a href="https://blairyfairy.github.io/BlairPage/" class="card-brand-mark-link" target="_blank" rel="noopener noreferrer" aria-label="Open the Blair Page main website in a new tab"><img src="BlairPageLogo.png" alt="" class="card-brand-mark" width="48" height="48" decoding="async"></a><span class="card-brand-text">Blair Page</span></h2>
+          <div class="sub-name">(Burness Drake McCoy)</div>
+        </div>
+        <h4>MBA AI Product Management, MS in AI 98% Complete, (Going into MSIT)</h4>
+        <h4>Blargh Honk Honk "The Destroyer"</h4>
+<!-- =========================
+     SOCIAL INLINE ROW (CENTERED SMALL)
+     ========================= -->
+
+<div class="brand-badge-row">
+  <!-- ===== LINKTREE ===== -->
+  <a href="https://linktr.ee/blairpage"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="badge-item compact-badge">
+
+    <span class="icon-wrap">
+      <svg viewBox="0 0 128 128">
+        <rect x="24" y="24" width="80" height="80" rx="22" fill="#9e829c"></rect>
+        <g transform="translate(64 61)">
+          <rect x="-5" y="-28" width="10" height="56" rx="5" fill="#f0eff4"></rect>
+          <rect x="-28" y="-5" width="56" height="10" rx="5" fill="#f0eff4"></rect>
+          <rect x="-5" y="-28" width="10" height="30" rx="5" transform="rotate(-45)" fill="#f0eff4"></rect>
+          <rect x="-5" y="-28" width="10" height="30" rx="5" transform="rotate(45)" fill="#f0eff4"></rect>
+          <rect x="-5" y="18" width="10" height="18" rx="5" fill="#f0eff4"></rect>
+        </g>
+      </svg>
+    </span>
+
+    <span class="copy">
+      <span class="label">Linktree</span>
+      <span class="sub">blairpage</span>
+    </span>
+
+  </a>
+
+
+  <!-- ===== DISCORD ===== -->
+  <a href="https://discord.com/users/BlairPage"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="badge-item compact-badge"
+     title="Discord: BlairPage">
+
+    <span class="icon-wrap">
+      <svg viewBox="0 0 24 24" fill="#9e829c" aria-hidden="true">
+        <defs>
+          <mask id="bp-discord-clyde-eye-cutouts">
+            <rect width="24" height="24" fill="white"/>
+            <ellipse cx="8.65" cy="10.65" rx="1.12" ry="1.48" fill="black"/>
+            <ellipse cx="15.35" cy="10.65" rx="1.12" ry="1.48" fill="black"/>
+          </mask>
+        </defs>
+        <path mask="url(#bp-discord-clyde-eye-cutouts)" d="M20.3 4.3A17.7 17.7 0 0 0 15.9 3c-.2.3-.4.7-.6 1a16.6 16.6 0 0 0-6.6 0c-.2-.3-.4-.7-.6-1a17.7 17.7 0 0 0-4.4 1.3C1.3 8.1.5 11.8.8 15.5a17.8 17.8 0 0 0 5.4 2.7c.4-.5.7-1 .9-1.6-.5-.2-1-.4-1.4-.6.1-.1.2-.2.3-.3a12.2 12.2 0 0 0 11 0l.3.3c-.5.2-1 .4-1.5.6.3.6.6 1.1.9 1.6a17.8 17.8 0 0 0 5.4-2.7c.4-4.3-.6-8-2.8-11.2Z"/>
+      </svg>
+    </span>
+
+    <span class="copy">
+      <span class="label">Discord</span>
+      <span class="sub">BlairPage</span>
+    </span>
+
+  </a>
+
+
+  <!-- ===== WHATSAPP ===== -->
+  <a href="https://wa.me/16502489346"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="badge-item compact-badge">
+
+    <span class="icon-wrap">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs><mask id="bp-whatsapp-transparent-handset"><rect width="24" height="24" fill="white"/><path fill="black" d="M7.15 5.9c-.47 0-.87.2-1.2.55-.56.59-.86 1.4-.86 2.32 0 1.62 1.03 3.56 2.83 5.38 1.88 1.88 4.2 3.12 6.32 3.4 1.13.15 2.11-.06 2.8-.59.57-.44 1.02-1.24 1.02-1.92 0-.24-.13-.4-.39-.53l-2.46-1.15c-.3-.14-.52-.12-.72.18l-1.05 1.27c-.17.21-.33.24-.64.09-.83-.39-1.59-.88-2.3-1.49-.65-.57-1.23-1.26-1.71-2.02-.15-.25-.1-.4.09-.6l.77-.9c.2-.22.25-.4.15-.65L8.75 6.5c-.15-.4-.36-.59-.72-.6h-.88Z"/></mask></defs>
+        <path fill="#9e829c" mask="url(#bp-whatsapp-transparent-handset)" d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5-1.3A10 10 0 1 0 12 2Z"/>
+      </svg>
+    </span>
+
+    <span class="copy">
+      <span class="label">WhatsApp</span>
+      <span class="sub">Message</span>
+    </span>
+
+  </a>
+
+
+  <!-- ===== DEVIANTART ===== -->
+  <a href="https://www.deviantart.com/blarghtrill"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="badge-item compact-badge">
+
+    <span class="icon-wrap">
+      <svg viewBox="0 0 24 24" fill="#9e829c">
+        <path d="M14.9 2H10.9L9.2 5.5H5.7V9H7.7L5.1 14H9.1L6.6 19H10.6L12.4 15.5H15.8V12H13.9L16.4 7H12.4L14.9 2Z"/>
+      </svg>
+    </span>
+
+    <span class="copy">
+      <span class="label">DeviantArt</span>
+      <span class="sub">blarghtrill</span>
+    </span>
+
+  </a>
+  <!-- ===== 666 AWS EXAM ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/aws_exam_results_pdf_viewer.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="666 AWS">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="heartagramBadgeFill" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#f0eff4"/>
+          <stop offset="52%" stop-color="#b79ab4"/>
+          <stop offset="100%" stop-color="#7b5b79"/>
+        </linearGradient>
+      </defs>
+
+      <!-- compact heartagram-style mark -->
+      <path
+        d="M32 7
+           L38.6 24.9
+           L57.7 24.9
+           L42.2 36.2
+           L48.2 54
+           L32 43.4
+           L15.8 54
+           L21.8 36.2
+           L6.3 24.9
+           L25.4 24.9
+           Z"
+        fill="url(#heartagramBadgeFill)"
+        stroke="#f0eff4"
+        stroke-opacity="0.34"
+        stroke-width="0.8"
+        stroke-linejoin="round"
+        style="filter:drop-shadow(0 0 4px rgba(158,130,156,.38));"
+      />
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">666 AWS</span>
+    <span class="sub">Exam PDF Viewer</span>
+  </span>
+
+</a>
+<!-- ===== LORDI GITHUB STATUS ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/linux_lordi_github_page.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="Lordi GitHub Status Page">
+
+  <span class="icon-wrap">
+    <!-- Linux (Tux minimal SVG styled to match your system) -->
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      
+      <!-- body -->
+      <ellipse cx="32" cy="38" rx="16" ry="18" fill="#9e829c"/>
+      
+      <!-- belly -->
+      <ellipse cx="32" cy="42" rx="10" ry="12" fill="#f0eff4"/>
+      
+      <!-- head -->
+      <circle cx="32" cy="22" r="10" fill="#9e829c"/>
+      
+      <!-- eyes -->
+      <circle cx="28" cy="21" r="2" fill="#f0eff4"/>
+      <circle cx="36" cy="21" r="2" fill="#f0eff4"/>
+      
+      <!-- beak -->
+      <polygon points="32,24 28,28 36,28" fill="#f0eff4"/>
+      
+      <!-- feet -->
+      <ellipse cx="24" cy="56" rx="4" ry="2" fill="#9e829c"/>
+      <ellipse cx="40" cy="56" rx="4" ry="2" fill="#9e829c"/>
+      
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">Lordi Github</span>
+    <span class="sub">Status Page</span>
+  </span>
+
+</a>
+<!-- ===== JAG REPORT ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/jag_report_page.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="Jag Report">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      
+      <!-- outer rounded square -->
+      <rect x="8" y="8" width="48" height="48" rx="14" fill="#9e829c"></rect>
+      
+      <!-- stylized J -->
+      <path d="M38 18 v18
+               c0 6-4 10-10 10
+               c-4 0-7-2-8-5"
+            fill="none"
+            stroke="#f0eff4"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      
+      <!-- dot accent -->
+      <circle cx="42" cy="16" r="2.2" fill="#f0eff4"/>
+      
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">Jag Report</span>
+    <span class="sub">View Page</span>
+  </span>
+
+</a>
+<!-- ===== PERSONALITY ASSESSMENTS ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/assessment_page.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="Personal Assessment">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+
+      <!-- outer circle -->
+      <circle cx="32" cy="32" r="24" fill="#9e829c"></circle>
+
+      <!-- head silhouette -->
+      <path d="
+        M32 18
+        c-6 0-10 4-10 10
+        v6
+        c0 4 2 7 5 9
+        v5
+        h10
+        v-5
+        c3-2 5-5 5-9
+        v-6
+        c0-6-4-10-10-10z"
+        fill="#f0eff4"/>
+
+      <!-- brain dots -->
+      <circle cx="28" cy="29" r="1.4" fill="#9e829c"/>
+      <circle cx="32" cy="26" r="1.4" fill="#9e829c"/>
+      <circle cx="36" cy="30" r="1.4" fill="#9e829c"/>
+      <circle cx="31" cy="34" r="1.4" fill="#9e829c"/>
+
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">Personal</span>
+    <span class="sub">Assessment</span>
+  </span>
+
+</a>
+<!-- ===== 95–100% ATS GAP DIFFERENTIAL ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/95-100_ATS_Gap_Differential.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="95%–100% ATS Gap Differential">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+      <!-- baseline -->
+      <path d="M10 50 H54"
+            fill="none"
+            stroke="#9e829c"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.55"/>
+      <!-- bars: 95 / 97 / 100 style -->
+      <rect x="14" y="30" width="9" height="20" rx="2" fill="#9e829c"/>
+      <rect x="28" y="22" width="9" height="28" rx="2" fill="#9e829c"/>
+      <rect x="42" y="14" width="9" height="36" rx="2" fill="#9e829c"/>
+      <!-- gap / differential wedge -->
+      <path d="M18 18 L26 26 L38 12"
+            fill="none"
+            stroke="#f0eff4"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+      <!-- small delta tick -->
+      <circle cx="48" cy="10" r="3.2" fill="#f0eff4"/>
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">ATS Gap</span>
+    <span class="sub">95–100%</span>
+  </span>
+
+</a>
+  
+<!-- ===== BLAIR'S ATS ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/Blairs_Job_Titles_ATS.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="Blair's ATS Score Titles">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+      <rect x="12" y="38" width="10" height="14" rx="2" fill="#9e829c"/>
+      <rect x="27" y="28" width="10" height="24" rx="2" fill="#9e829c"/>
+      <rect x="42" y="16" width="10" height="36" rx="2" fill="#9e829c"/>
+      <path d="M14 20 L22 28 L36 12"
+            fill="none"
+            stroke="#f0eff4"
+            stroke-width="3.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">Blair's ATS</span>
+    <span class="sub">Score Titles</span>
+  </span>
+
+</a>
+<!-- ===== DOCKERHUB ===== -->
+<a href="https://hub.docker.com/repositories/blairyfairy"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="DockerHub">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <!-- Docker whale (simplified, mauve palette) -->
+      <rect x="8" y="28" width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <rect x="20" y="28" width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <rect x="32" y="28" width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <rect x="20" y="18" width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <rect x="32" y="18" width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <rect x="32" y="8"  width="10" height="8" rx="1.5" fill="#9e829c"/>
+      <!-- body / whale -->
+      <path d="M8 38
+               h38
+               c6 0 10 3 12 7
+               c1 2 1 4-1 5
+               c-2 1-4 1-6 0
+               c-3-1-5-1-8 0
+               H8
+               Z"
+            fill="#9e829c"/>
+      <!-- eye -->
+      <circle cx="48" cy="42" r="2.2" fill="#f0eff4"/>
+      <!-- water line -->
+      <path d="M6 48h52" stroke="#9e829c" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">DockerHub</span>
+    <span class="sub">Repositories</span>
+  </span>
+
+</a>
+  
+<!-- ===== GARDENING GALLERY ===== -->
+<a href="https://blairyfairy.github.io/BlairPage/blairs_gardening_gallery.html"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="badge-item compact-badge"
+   title="Blair's Gardening Gallery">
+
+  <span class="icon-wrap">
+    <svg viewBox="0 0 64 64"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+
+      <path d="M32 55V31"
+            fill="none"
+            stroke="var(--dusty-mauve)"
+            stroke-width="4"
+            stroke-linecap="round"/>
+
+      <path d="M32 34C24 25 16 24 9 27C11 37 19 43 32 42"
+            fill="none"
+            stroke="var(--dusty-mauve)"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+
+      <path d="M32 34C40 24 48 23 55 26C53 36 45 42 32 42"
+            fill="none"
+            stroke="var(--dusty-mauve)"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+
+      <path d="M32 31C28 21 30 12 38 7C45 16 43 24 32 31Z"
+            fill="none"
+            stroke="var(--dusty-mauve)"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </svg>
+  </span>
+
+  <span class="copy">
+    <span class="label">Gardening</span>
+    <span class="sub">Gallery</span>
+  </span>
+
+</a>
+</div>
+
+
+<style>
+
+/* ===== ROW (CENTERED) ===== */
+.brand-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.28rem; /* tighter */
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* ===== ITEMS ===== */
+.badge-item {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+/* ===== HOVER ===== */
+.badge-item:hover {
+  transform: translateY(-3px);
+  filter: drop-shadow(0 8px 14px rgba(0,0,0,0.5));
+}
+
+/* ===== ICON SMALLER ===== */
+.icon-wrap {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+}
+
+.icon-wrap svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===== TEXT SMALLER ===== */
+.copy {
+  display: flex;
+  flex-direction: column;
+  margin-left: 0.28rem;
+}
+
+.label {
+  color: var(--dusty-mauve);
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+.sub {
+  color: var(--dusty-mauve);
+  opacity: 0.8;
+  font-size: 0.56rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .brand-badge-row {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+
+    /* 👇 THIS is the key */
+    max-width: 260px; /* controls wrap into ~2 rows */
+    margin: 0 auto;
+  }
+
+  .badge-item {
+    flex: 0 0 auto;
+  }
+}
+
+</style>
+      </section>
+
+      <nav class="social-links">
+        <a href="https://blairyfairy.github.io/BlairPage/" class="tooltip" data-tooltip="BlairPage" target="_blank" rel="noopener noreferrer">💼</a>
+        <a href="https://shocktherapyrebuilding.com/" class="tooltip" data-tooltip="Website" target="_blank" rel="noopener noreferrer">🌐</a>
+        <a href="https://github.com/Blairyfairy" class="tooltip" data-tooltip="GitHub" target="_blank" rel="noopener noreferrer">🖥️</a>
+      </nav>
+<!-- Karen It + Connect Buttons — Toggle-Matched Outline Style -->
+<style>
+.profile-action-row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  width: 100% !important;
+  margin-top: 0.8rem !important;
+  flex-wrap: nowrap !important;
+}
+.profile-action-row .karen-hero-btn,
+.profile-action-row .follow-btn {
+  width: 94px !important;
+  min-width: 94px !important;
+  max-width: 94px !important;
+
+  height: 31px !important;
+  min-height: 31px !important;
+  max-height: 31px !important;
+
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+
+  /* 🔥 HARD RESET ALL DIFFERENCES */
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+
+  border: 1px solid var(--glass-border) !important;
+  border-radius: 20px !important;
+
+  background: transparent !important;
+  color: var(--ghost-white) !important;
+
+  box-shadow: none !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+
+  font-size: 0.76rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.2s ease !important;
+}
+
+</style>
+
+<div class="profile-action-row">
+  <a
+    class="karen-hero-btn"
+    href="https://blairyfairy.github.io/BlairPage/let_me_karen_that_for_u.html"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <span class="karen-hero-title">Karen It</span>
+  </a>
+
+  <button id="followBtn" class="follow-btn" type="button">
+    <span class="btn-text">Connect</span>
+  </button>
+</div>
+</div>
+ 
+    </article>
+  </main>
+
+<style>
+/* FORCE Karen text to match Connect text vertical placement exactly */
+.profile-action-row .karen-hero-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  line-height: 31px !important;
+}
+
+.profile-action-row .karen-hero-btn .karen-hero-title {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  width: 100% !important;
+  height: 31px !important;
+  min-height: 31px !important;
+  max-height: 31px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif !important;
+  font-size: 0.76rem !important;
+  font-weight: 600 !important;
+  line-height: 31px !important;
+  letter-spacing: 0.02em !important;
+
+  position: relative !important;
+  top: 1px !important;
+
+  transform: none !important;
+  vertical-align: middle !important;
+  text-align: center !important;
+}
+</style>
+  <style>
+/* ULTRA FORCE Karen vertical alignment fix */
+.profile-action-row .karen-hero-btn .karen-hero-title {
+  position: relative !important;
+  top: auto !important;
+
+  transform: translateY(-1px) !important; /* 🔥 THIS WILL ACTUALLY MOVE IT */
+
+  display: inline-block !important; /* break flex centering dominance */
+  line-height: 33px !important;
+}
+</style>
+<style id="forced-badge-row-only-final">
+  .profile-info .brand-badge-row{
+    display:grid !important;
+    grid-template-columns:repeat(4,minmax(0,1fr)) !important;
+    gap:0.45rem !important;
+    width:100% !important;
+    max-width:520px !important;
+    margin:1.1rem auto 0 !important;
+    align-items:stretch !important;
+    justify-items:stretch !important;
+  }
+
+  .profile-info .brand-badge-row > .badge-item{
+    width:100% !important;
+    min-width:0 !important;
+    max-width:none !important;
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:0.22rem !important;
+    padding:0.15rem 0.18rem !important;
+    box-sizing:border-box !important;
+    overflow:hidden !important;
+  }
+
+  .profile-info .brand-badge-row > .badge-item .icon-wrap,
+  .profile-info .brand-badge-row > .badge-item .icon-wrap svg{
+    width:18px !important;
+    height:18px !important;
+    flex:0 0 18px !important;
+  }
+
+  .profile-info .brand-badge-row > .badge-item .copy{
+    min-width:0 !important;
+    margin-left:0.16rem !important;
+    overflow:hidden !important;
+  }
+
+  .profile-info .brand-badge-row > .badge-item .label{
+    font-size:0.68rem !important;
+    line-height:1.05 !important;
+    white-space:nowrap !important;
+    overflow:hidden !important;
+    text-overflow:ellipsis !important;
+  }
+
+  .profile-info .brand-badge-row > .badge-item .sub{
+    font-size:0.50rem !important;
+    line-height:1.05 !important;
+    white-space:nowrap !important;
+    overflow:hidden !important;
+    text-overflow:ellipsis !important;
+  }
+
+  @media(max-width:520px){
+    .profile-info .brand-badge-row{
+      grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+      max-width:300px !important;
+    }
+  }
+</style>
+
+<style id="lock-credential-header-style">
+  .credential-header::before,
+  .credential-header::after{ content:none !important; display:none !important; }
+</style>
+<script id="lock-credential-header">
+(function(){
+  var el = document.querySelector('.credential-header');
+  if(!el) return;
+  if(el.classList.contains('bp-brand-links')) return; /* preserve working credential anchors */
+  var original = el.innerHTML;
+  var parent = el.parentNode;
+  var protoHTML = Object.getOwnPropertyDescriptor(Element.prototype, 'innerHTML');
+
+  /* FORCE: render the header text from a closed shadow root.
+     Anything a script writes into the normal DOM of this element is never displayed. */
+  try {
+    var shadow = el.attachShadow({ mode: 'closed' });
+    var span = document.createElement('span');
+    span.innerHTML = original;
+    shadow.appendChild(span);
+  } catch(e){}
+
+  /* Block common ways a script can rewrite the header text */
+  ['innerHTML','textContent','innerText','outerHTML'].forEach(function(n){
+    var proto = n === 'innerText' ? HTMLElement.prototype : (n === 'textContent' ? Node.prototype : Element.prototype);
+    var desc = Object.getOwnPropertyDescriptor(proto, n);
+    if(!desc) return;
+    try { Object.defineProperty(el, n, { configurable:true, get:function(){ return desc.get.call(el); }, set:function(){} }); } catch(e){}
+  });
+  ['appendChild','removeChild','replaceChild','insertBefore','append','prepend','replaceChildren','insertAdjacentHTML','insertAdjacentText','remove'].forEach(function(m){
+    try { el[m] = function(){}; } catch(e){}
+  });
+
+  /* Backup: restore original text / element if anything still touches it */
+  var restoring = false;
+  function restore(){
+    if(restoring) return;
+    restoring = true;
+    if(el.parentNode !== parent){ try { parent.insertBefore(el, parent.firstChild); } catch(e){} }
+    if(protoHTML.get.call(el) !== original) protoHTML.set.call(el, original);
+    restoring = false;
+  }
+  var obs = new MutationObserver(restore);
+  obs.observe(el, {childList:true, characterData:true, subtree:true, attributes:true});
+  if(parent) obs.observe(parent, {childList:true});
+})();
+</script>
+<script id="forced-move-personality-into-badge-row-only">
+(function(){
+  const row = document.querySelector('.profile-info .brand-badge-row');
+  const orphan = document.querySelector('.profile-info > a.badge-item[href*="assessment_page.html"]');
+  if(row && orphan && !row.contains(orphan)){
+    row.appendChild(orphan);
+  }
+})();
+</script>
+<script>
+(function () {
+  var VIDEO_ID = '0ey_AWgtqt8';
+
+  var PLAYER_ID = 'left-floating-player-rvb-destroyer';
+  var BUTTON_ID = 'left-floating-button-rvb-destroyer';
+  var STYLE_ID = 'left-floating-player-style-rvb-destroyer';
+  var OPTIONS_ID = 'left-floating-video-options-rvb-destroyer';
+
+  var VIDEO_OPTIONS = [
+    { id: 'i9uKEmUjNPs', label: 'Red vs Blue AMV: Radioactive (Kendrick Lamar Remix)' },
+    { id: '0ey_AWgtqt8', label: 'Red vs. Blue - Blarg Honk' },
+    { id: 'Xk7sDi3V8xU', label: 'Fiddle And The Drum' },
+    { id: '4f89WIPnxBw', label: 'Angel of iO Celldweller' },
+    { id: 'Xj8_rNibVPY', label: 'Halo 2: The Oracle' },
+    { id: 'NBe3bwiodGY', label: 'Halo 2 Anniversary Cutscenes - "13 - Edification" HD' },
+    { id: 'AE4Zyqny5bw', label: 'Halo 2 Anniversary Cutscenes - "14 - Helljumpers" HD' },
+    { id: 'zC0HLtc5AxQ', label: 'Battlefield 2142 Maximum Pod Surfing' },
+    { id: 'l0XMuBec_pg', label: 'Diddy Kong Racing Walkthrough Pt 56: Accessing Future Fun Land' },
+    { id: 'hj_NOpWHX3Q', label: 'Diddy Kong Racing Keys - All Key Locations' },
+    { id: 'WBT_JRpR5is', label: 'Hellraiser VNV Nation Remix' },
+    { id: 's1RZUGCP13o', label: 'Wumpscut - Totmacher' },
+    { id: '1yQBPCKKmM4', label: 'Hang Him Higher' },
+    { id: 'FQouV5Df8ZM', label: 'The Source' },
+    { id: 'mpqQ6yPPi5w', label: 'Grendel - Timewave Zero (2012) full album' },
+    { id: 'A8pBe1Zbd3Y', label: 'Combichrist - Sent To Destroy (music video)' },
+    { id: '7bEbCDZYXh8', label: 'This Is My Rifle' },
+    { id: '_9J8ccza1OI', label: 'Combichrist - Never Surrender [HQ] [Devil May Cry Soundtrack]' },
+    { id: 'eWdA1DKfbwo', label: 'Static-X - Destroyer' },
+    { id: 'TasujsNonuY', label: 'The Great Destroyer - Modwheelmood' },
+    { id: 'yrzgD3bNbZk', label: 'RWBY: Ruby Rose vs. Pack of Beowolves (60FPS)' },
+    { id: 'UglIp5xR8jE', label: "Ada's Seizure Of Power" },
+    { id: 'J2uAbuhagkE', label: 'Area-51 - Cutscene 03: Edgar' },
+    { id: '497GZcoZsA8', label: 'Assemblage 23 - Crosstalk.mp4' },
+    { id: '6lJgFGML12g', label: 'KMFDM - Virus 1989' }
+  ];
+
+  var activeVideoId = VIDEO_ID;
+  var activeVideoTitle = VIDEO_OPTIONS[0].label;
+  var EMBED_BASE = 'https://www.youtube.com/embed/';
+
+  function buildSrc(muted) {
+    return EMBED_BASE + activeVideoId +
+      '?autoplay=1' +
+      '&mute=' + (muted ? '1' : '0') +
+      '&controls=1' +
+      '&playsinline=1' +
+      '&rel=0' +
+      '&modestbranding=1' +
+      '&enablejsapi=1';
+  }
+
+  function removeOld() {
+    [PLAYER_ID, BUTTON_ID, STYLE_ID, OPTIONS_ID].forEach(function(id){
+      var el = document.getElementById(id);
+      if (el) el.parentNode.removeChild(el);
+    });
+  }
+
+  function injectStyle() {
+    var style = document.createElement('style');
+    style.id = STYLE_ID;
+
+    style.innerHTML =
+      '#' + PLAYER_ID + '{position:fixed!important;left:20px!important;bottom:78px!important;width:260px!important;height:150px!important;z-index:2147483000!important;border-radius:12px!important;overflow:hidden!important;background:#000!important;box-shadow:0 10px 25px rgba(0,0,0,.6)!important;display:none!important;}' +
+      '#' + PLAYER_ID + '.open{display:block!important;}' +
+      '#' + OPTIONS_ID + '{position:fixed!important;left:20px!important;bottom:236px!important;width:260px!important;z-index:2147483002!important;display:none!important;grid-template-columns:1fr!important;gap:6px!important;padding:8px!important;border-radius:12px!important;background:rgba(23,14,32,.84)!important;border:1px solid rgba(240,239,244,.28)!important;box-shadow:0 10px 25px rgba(0,0,0,.50)!important;backdrop-filter:blur(10px)!important;-webkit-backdrop-filter:blur(10px)!important;box-sizing:border-box!important;max-height:44vh!important;overflow-y:auto!important;overscroll-behavior:contain!important;}' +
+      '#' + OPTIONS_ID + '.open{display:grid!important;}' +
+      '#' + OPTIONS_ID + ' button{width:100%!important;box-sizing:border-box!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:10px!important;padding:6px 7px!important;background:rgba(255,255,255,.12)!important;color:#fff!important;font:700 10.5px/1.18 Inter,system-ui,sans-serif!important;text-align:left!important;cursor:pointer!important;white-space:normal!important;overflow-wrap:anywhere!important;box-shadow:none!important;}' +
+      '#' + OPTIONS_ID + ' button.active,#' + OPTIONS_ID + ' button:hover{background:rgba(158,130,156,.42)!important;}' +
+      '#' + PLAYER_ID + ' iframe{width:100%!important;height:100%!important;border:0!important;display:block!important;background:#000!important;}' +
+      '#' + BUTTON_ID + '{position:fixed!important;left:20px!important;bottom:20px!important;width:52px!important;height:52px!important;z-index:2147483001!important;border-radius:50%!important;border:1px solid rgba(240,239,244,.35)!important;background:rgba(58,62,59,.72)!important;color:#fff!important;cursor:pointer!important;font-size:1.15rem!important;font-weight:700!important;display:flex!important;align-items:center!important;justify-content:center!important;box-shadow:0 8px 20px rgba(0,0,0,.45)!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important;touch-action:manipulation!important;}' +
+      '#' + BUTTON_ID + ':hover{background:rgba(158,130,156,.34)!important;transform:translateY(-2px)!important;}' +
+      '@media(max-width:640px){#' + PLAYER_ID + '{left:12px!important;bottom:72px!important;width:calc(100vw - 24px)!important;height:calc((100vw - 24px) * .5625)!important;}#' + OPTIONS_ID + '{left:12px!important;bottom:calc(72px + ((100vw - 24px) * .5625) + 8px)!important;width:calc(100vw - 24px)!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important;padding:7px!important;max-height:38vh!important;}#' + OPTIONS_ID + ' button{font-size:9.5px!important;line-height:1.12!important;padding:6px!important;}#' + BUTTON_ID + '{left:12px!important;bottom:12px!important;}}';
+
+    document.head.appendChild(style);
+  }
+
+  function createPlayer() {
+    removeOld();
+    injectStyle();
+
+    var player = document.createElement('div');
+    player.id = PLAYER_ID;
+
+    var options = document.createElement('div');
+    options.id = OPTIONS_ID;
+
+    var button = document.createElement('button');
+    button.id = BUTTON_ID;
+    button.type = 'button';
+
+    var state = 'closed';
+
+    function setButton() {
+      if (state === 'closed') button.innerHTML = '▶';
+      if (state === 'muted') button.innerHTML = '🔊';
+      if (state === 'playing') button.innerHTML = '🔇';
+      if (state === 'stopped') button.innerHTML = '✕';
+      button.setAttribute('aria-label', activeVideoTitle);
+      button.setAttribute('title', activeVideoTitle);
+    }
+
+    function pauseOtherYouTubeFrames() {
+      document.querySelectorAll('iframe[src*="youtube.com/embed/"], iframe[src*="youtube-nocookie.com/embed/"]').forEach(function (frame) {
+        try {
+          frame.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":""}', '*');
+        } catch (e) {}
+      });
+    }
+
+    function loadIframe(muted) {
+      pauseOtherYouTubeFrames();
+      player.innerHTML =
+        '<iframe src="' + buildSrc(muted) + '" title="' + activeVideoTitle.replace(/"/g, '&quot;') + '" allow="autoplay; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>';
+    }
+
+    VIDEO_OPTIONS.forEach(function(item){
+      var optionButton = document.createElement('button');
+      optionButton.type = 'button';
+      optionButton.textContent = item.label;
+
+      if(item.id === activeVideoId) optionButton.className = 'active';
+
+      optionButton.addEventListener('click', function(e){
+        e.preventDefault();
+        e.stopPropagation();
+
+        activeVideoId = item.id;
+        activeVideoTitle = item.label;
+
+        options.querySelectorAll('button').forEach(function(btn){
+          btn.classList.remove('active');
+        });
+
+        optionButton.classList.add('active');
+        setButton();
+
+        if(state === 'closed' || state === 'stopped') {
+          state = 'muted';
+          player.classList.add('open');
+          options.classList.add('open');
+          loadIframe(true);
+          setButton();
+          return;
+        }
+
+        if(state === 'muted') loadIframe(true);
+        if(state === 'playing') loadIframe(false);
+      });
+
+      options.appendChild(optionButton);
+    });
+
+    button.addEventListener('click', function(e){
+      e.preventDefault();
+      e.stopPropagation();
+
+      if(state === 'closed') {
+        state = 'muted';
+        player.classList.add('open');
+        options.classList.add('open');
+        loadIframe(true);
+        setButton();
+        return;
+      }
+
+      if(state === 'muted') {
+        state = 'playing';
+        loadIframe(false);
+        setButton();
+        return;
+      }
+
+      if(state === 'playing') {
+        state = 'stopped';
+        player.innerHTML = '';
+        player.classList.add('open');
+        options.classList.add('open');
+        setButton();
+        return;
+      }
+
+      if(state === 'stopped') {
+        state = 'closed';
+        player.innerHTML = '';
+        player.classList.remove('open');
+        options.classList.remove('open');
+        setButton();
+      }
+    });
+
+    document.body.appendChild(player);
+    document.body.appendChild(options);
+    document.body.appendChild(button);
+
+    setButton();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', createPlayer);
+  } else {
+    createPlayer();
+  }
+})();
+</script> 
+</body>
+</html>
+
+
+
+
+
+
+<!-- Append-only merge fix: keep the card gemstone-to-name gap consistent with desktop at every viewport size. -->
+<style id="card-logo-gap-match-desktop-all-sizes">
+  .profile-card .card-brand-lockup {
+    grid-template-columns: auto auto !important;
+    column-gap: 0.38em !important;
+    justify-content: center !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+  }
+  .profile-card .card-brand-mark {
+    grid-column: 1 !important;
+    margin: 0 !important;
+    justify-self: end !important;
+  }
+  .profile-card .card-brand-text {
+    grid-column: 2 !important;
+    justify-self: start !important;
+    text-align: left !important;
+  }
+  .profile-card .card-brand-lockup .sub-name {
+    grid-column: 2 !important;
+    justify-self: center !important;
+  }
+  @media (max-width: 480px) {
+    .profile-card .card-brand-lockup { column-gap: 0.38em !important; }
+    .profile-card .card-brand-mark { margin: 0 !important; }
+  }
+</style>
+
+
+<!-- Append-only merge fix: match the desktop-approved gemstone-to-first-letter gap only; preserve all card positioning and other styling. -->
+<style id="card-logo-to-name-gap-only-merge-fix">
+html body .profile-card .card-brand-lockup {
+  column-gap: 0.14em !important;
+}
+</style>
+
+
+<!-- Append-only: badge row matches index.html's compact (small-window) badges; only difference is the centered layout. -->
+<style id="card-badge-row-match-index-html-compact">
+  /* ROW: same wrapping flex + same gap as index.html small sizes (clamp(.24rem,1vw,.35rem) both directions), centered. Never stacks. */
+  html body .profile-info .brand-badge-row{
+    display:flex !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:clamp(.24rem,1vw,.35rem) !important;
+    grid-template-columns:none !important;
+    width:100% !important;
+    max-width:520px !important;
+  }
+
+  /* ITEM: same as index.html (no card-grid padding/clipping) */
+  html body .profile-info .brand-badge-row > .badge-item{
+    display:inline-flex !important;
+    flex-direction:row !important;
+    align-items:center !important;
+    justify-content:center !important;
+    flex:0 1 auto !important;
+    position:relative !important;
+    isolation:isolate !important;
+    width:auto !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    margin:0 !important;
+    padding:0 !important;
+    gap:0 !important;
+    overflow:visible !important;
+    text-decoration:none !important;
+    background:transparent !important;
+    border:0 !important;
+    transition:transform 0.2s ease, filter 0.2s ease !important;
+  }
+
+  /* HOVER: index.html's final hover = 3px lift + soft shadow, no bounce animation */
+  html body .profile-info .brand-badge-row > .badge-item:hover,
+  html body .profile-info .brand-badge-row > .badge-item:focus-visible{
+    animation:none !important;
+    transform:translateY(-3px) !important;
+    filter:drop-shadow(0 8px 14px rgba(0,0,0,0.5)) !important;
+  }
+
+  /* ICON: index.html compact size (20px artwork in the same 26px flex box) */
+  html body .profile-info .brand-badge-row > .badge-item .icon-wrap{
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+    flex:0 0 26px !important;
+    width:20px !important;
+    height:20px !important;
+  }
+  html body .profile-info .brand-badge-row > .badge-item .icon-wrap svg{
+    display:block !important;
+    width:20px !important;
+    height:20px !important;
+    flex:0 0 auto !important;
+  }
+
+  /* TEXT: index.html compact sizes */
+  html body .profile-info .brand-badge-row > .badge-item .copy{
+    display:flex !important;
+    flex-direction:column !important;
+    justify-content:center !important;
+    margin-left:0.35rem !important;
+    min-width:auto !important;
+    overflow:visible !important;
+  }
+  html body .profile-info .brand-badge-row > .badge-item .label{
+    font-weight:700 !important;
+    font-size:0.68rem !important;
+    line-height:normal !important;
+    white-space:normal !important;
+    overflow:visible !important;
+    text-overflow:clip !important;
+  }
+  html body .profile-info .brand-badge-row > .badge-item .sub{
+    opacity:0.8 !important;
+    font-size:0.5rem !important;
+    line-height:normal !important;
+    white-space:normal !important;
+    overflow:visible !important;
+    text-overflow:clip !important;
+  }
+
+  /* LINK COLOR: mauve at rest, white (+ soft glow above 900px) on hover, same as index.html */
+  html body .profile-info .brand-badge-row > a.badge-item,
+  html body .profile-info .brand-badge-row > a.badge-item:link,
+  html body .profile-info .brand-badge-row > a.badge-item:visited,
+  html body .profile-info .brand-badge-row > a.badge-item:active,
+  html body .profile-info .brand-badge-row > a.badge-item:focus,
+  html body .profile-info .brand-badge-row > a.badge-item:focus-visible{
+    color:#9e829c !important;
+    -webkit-text-fill-color:#9e829c !important;
+    text-decoration-color:#9e829c !important;
+    text-shadow:none !important;
+  }
+  html body .profile-info .brand-badge-row > a.badge-item:hover,
+  html body .profile-info .brand-badge-row > a.badge-item:visited:hover,
+  html body .profile-info .brand-badge-row > a.badge-item:active:hover{
+    color:#f0eff4 !important;
+    -webkit-text-fill-color:#f0eff4 !important;
+    text-decoration-color:#f0eff4 !important;
+    text-shadow:0 0 5px rgba(240,239,244,0.30),0 0 14px rgba(240,239,244,0.42) !important;
+  }
+  @media (max-width:900px){
+    html body .profile-info .brand-badge-row > a.badge-item:hover,
+    html body .profile-info .brand-badge-row > a.badge-item:visited:hover,
+    html body .profile-info .brand-badge-row > a.badge-item:active:hover{
+      text-shadow:none !important;
+    }
+  }
+  @media (prefers-reduced-motion:reduce){
+    html body .profile-info .brand-badge-row > .badge-item,
+    html body .profile-info .brand-badge-row > .badge-item:hover{
+      transition:none !important;
+      transform:none !important;
+    }
+  }
+</style>
+
+<!-- Forced final override (append-only, nothing above this line was changed): strictly center the "Blair Page" text and the name line under it on the card axis (same axis as the circle photo).
+     The logo sits to the LEFT of the "Blair Page" text at the exact same distance (0.14rem = 2.24px, the approved gap) at every size and version.
+     Layout: 3-column grid [1fr | text | 1fr] -> the text column is always dead center; the logo is end-aligned in the left column so it hugs the text's left edge;
+     the name line spans all columns and is centered. The :not(#id) pieces give ID-level specificity so no earlier !important rule can win. -->
+<style id="card-brand-strict-center-logo-left-forced-final">
+html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-lockup:not(#bpBrandD){
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) !important;
+  grid-template-rows:auto auto !important;
+  column-gap:0 !important;
+  justify-content:stretch !important;
+  justify-items:stretch !important;
+  width:100% !important;
+  max-width:100% !important;
+  box-sizing:border-box !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+}
+html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-heading:not(#bpBrandD){
+  display:contents !important;
+}
+html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-mark:not(#bpBrandD){
+  grid-column:1 !important;
+  grid-row:1 !important;
+  justify-self:end !important;
+  margin:0 0.14rem 0 0 !important;   /* the approved logo-to-name distance (0.14 of the lockup 1rem font size), identical at every size */
+}
+html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-text:not(#bpBrandD){
+  grid-column:2 !important;
+  grid-row:1 !important;
+  justify-self:center !important;
+  text-align:center !important;
+}
+html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-lockup:not(#bpBrandD) .sub-name{
+  grid-column:1 / -1 !important;
+  grid-row:2 !important;
+  justify-self:center !important;
+  text-align:center !important;
+}
+@media (max-width:480px){
+  html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-lockup:not(#bpBrandD){ column-gap:0 !important; }
+  html:not(#bpBrandA):not(#bpBrandB) body:not(#bpBrandC) .profile-card .card-brand-mark:not(#bpBrandD){ margin:0 0.14rem 0 0 !important; }
+}
+</style>
+
+<!-- Append-only: the entire Blair Page name/alias lockup triggers the unchanged Celestial gemstone flash. -->
+<style id="celestial-gem-whole-name-hover">
+  .profile-card .card-brand-lockup:hover .card-brand-mark {
+    filter:
+      brightness(1.08)
+      saturate(1.12)
+      drop-shadow(0 0 2px rgba(255,255,255,0.98))
+      drop-shadow(0 0 5px rgba(247,225,255,0.95))
+      drop-shadow(0 0 10px rgba(205,160,218,0.9))
+      drop-shadow(0 0 16px rgba(155,113,190,0.62)) !important;
+    animation: cardBrandLogoGemTilt 920ms cubic-bezier(.22,.7,.25,1) both;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .profile-card .card-brand-lockup:hover .card-brand-mark { animation: none !important; }
+  }
+</style>
